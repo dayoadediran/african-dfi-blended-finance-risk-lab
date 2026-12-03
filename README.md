@@ -12,8 +12,8 @@ How a Development Finance Institution (DFI) sizes concessional first-loss guaran
 
 Local-currency lending in Africa faces sharp **wrong-way risk**: when a currency devalues rapidly, local borrowers earn local revenue while imported costs spike, pushing up defaults at the exact moment USD recovery values drop.
 
-- **Tier 3 High FX Stress (real World Bank data):** Nigeria (**129.2%** worst 1-yr FX shock, 19.7% recent CPI), Angola (**119.7%** FX shock, 77.1% ext debt/GNI), Ethiopia (**51.3%** FX shock, **1.36 mo** import reserves), Zambia (**128.5%** ext debt/GNI, 42.3% FX shock), and Ghana (**46.2%** FX shock, **2.73 mo** reserves).
-- **Tier 2 Moderate FX & Debt (real):** Egypt (**77.4%** FX shock, 4.59 mo reserves) and Senegal (**123.3%** ext debt/GNI, CFA-pegged 19.7% max FX shock).
+- **Tier 3 High FX Stress (real World Bank data):** Nigeria (**129.2%** 2024 Naira FX shock; **19.7%** 2019 to 2024 avg CPI, reaching **33.2%** in 2024), Angola (**119.7%** FX shock, 77.1% ext debt/GNI), Ethiopia (**51.3%** FX shock, **1.36 mo** import reserves), Zambia (**128.5%** ext debt/GNI, 42.3% FX shock), and Ghana (**46.2%** FX shock, **2.73 mo** reserves).
+- **Tier 2 Moderate FX & Debt (real):** Egypt (**77.4%** FX shock, 4.59 mo reserves) and Senegal (**123.3%** 2019 to 2024 avg total external debt stock/GNI per World Bank IDS including public + private/SOE debt; **19.7%** worst 1-yr FX shock from the 2015 Euro/CFA move, identical to CFA peers Cote d'Ivoire and Cameroon). *(Note: World Bank reports missing country-level reserves for WAEMU members because reserves are pooled at the BCEAO regional central bank; our table notes median-filled reserve cells for scoring.)*
 - **Tier 1 Resilient / Lower FX Volatility (real):** Botswana (10.9% ext debt/GNI, 6.50 mo reserves), Morocco, Cameroon, South Africa, Cote d'Ivoire, Tanzania, Kenya, Uganda, and Rwanda.
 
 <p align="center"><img src="outputs/charts/01_africa_wb_fx_tail_and_debt_map.png" alt="Real 2000 to 2024 World Bank African FX tail shocks and debt vs reserves" width="740"></p>
