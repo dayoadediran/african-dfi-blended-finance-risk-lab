@@ -1,0 +1,4 @@
+allocation_strategy,expected_loss_pct,portfolio_99pct_cvar_pct,economic_capital_mm,tier3_frontier_share_pct,estimated_jobs_supported,jobs_per_1m_economic_capital,expected_net_yield_pct
+1_Equal_Weight_16_Countries,4.89,14.77,29.53,31.2,21162,716.6,6.72
+2_Min_Tail_Risk_Conservative,3.35,10.16,20.32,10.0,20888,1028.0,7.34
+3_Impact_Optimized_With_CVaR_Cap,4.57,13.64,27.27,33.5,22371,820.3,6.92

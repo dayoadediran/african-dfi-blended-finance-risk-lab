@@ -1,0 +1,17 @@
+iso3,country,risk_tier,jobs_per_1m_usd,expected_loss_hedged_pct,weight_equal_pct,weight_min_risk_pct,weight_impact_opt_pct
+AGO,Angola,Tier_3_High_FX_Stress,117.5,10.67,6.25,2.0,2.0
+NGA,Nigeria,Tier_3_High_FX_Stress,117.1,8.57,6.25,2.0,11.09
+ETH,Ethiopia,Tier_3_High_FX_Stress,110.4,6.38,6.25,2.0,2.0
+ZMB,Zambia,Tier_3_High_FX_Stress,114.2,6.53,6.25,2.0,3.38
+GHA,Ghana,Tier_3_High_FX_Stress,115.8,6.86,6.25,2.0,15.0
+EGY,"Egypt, Arab Rep.",Tier_2_Moderate_FX_Debt,106.5,9.84,6.25,2.0,2.0
+SEN,Senegal,Tier_2_Moderate_FX_Debt,104.8,3.37,6.25,2.0,2.0
+RWA,Rwanda,Tier_1_Resilient_Low_FX,109.5,3.26,6.25,9.53,2.0
+UGA,Uganda,Tier_1_Resilient_Low_FX,114.3,3.23,6.25,2.0,15.0
+KEN,Kenya,Tier_1_Resilient_Low_FX,104.3,2.83,6.25,10.91,2.0
+TZA,Tanzania,Tier_1_Resilient_Low_FX,114.4,2.83,6.25,14.56,15.0
+CIV,Cote d'Ivoire,Tier_1_Resilient_Low_FX,110.4,2.6,6.25,15.0,7.53
+ZAF,South Africa,Tier_1_Resilient_Low_FX,64.0,4.05,6.25,2.0,2.0
+CMR,Cameroon,Tier_1_Resilient_Low_FX,114.5,2.44,6.25,15.0,15.0
+MAR,Morocco,Tier_1_Resilient_Low_FX,72.6,2.16,6.25,15.0,2.0
+BWA,Botswana,Tier_1_Resilient_Low_FX,102.7,2.56,6.25,2.0,2.0

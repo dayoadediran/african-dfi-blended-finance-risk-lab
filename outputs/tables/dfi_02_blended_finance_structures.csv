@@ -1,0 +1,5 @@
+structure,first_loss_tranche_pct,dfi_concessional_capital_mm,commercial_senior_capital_mm,catalytic_mobilization_ratio_x,annual_fx_hedge_carry_mm,senior_expected_loss_pct,senior_99pct_var_pct,senior_99pct_cvar_pct,prob_senior_impairment_pct,meets_commercial_ig_hurdle
+1_Commercial_Only_No_Guarantee,0.0,0.0,200.0,0.0,0.0,5.813,15.29,18.64,100.0,No
+2_Blended_12pct_First_Loss,12.0,24.0,176.0,7.33,0.0,0.108,3.74,7.54,3.24,No
+3_Blended_18pct_First_Loss,18.0,36.0,164.0,4.56,0.0,0.019,0.0,0.02,0.41,Yes
+4_Blended_12pct_FL_Plus_Tier3_FX_Hedge,12.0,24.0,176.0,7.33,2.38,0.031,0.04,3.14,1.02,No

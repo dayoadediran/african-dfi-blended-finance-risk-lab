@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfi-risk"
+version = "0.1.0"
+description = "African Development Finance and Blended-Finance Risk Lab: World Bank Macro-FX Vulnerability, First-Loss Guarantee Sizing and Impact Capital Allocation"
+requires-python = ">=3.9"
+dependencies = [
+    "duckdb>=1.0.0",
+    "numpy>=1.26.0",
+    "pandas>=2.1.0",
+    "scipy>=1.11.0",
+    "matplotlib>=3.8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
